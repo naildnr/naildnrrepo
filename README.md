@@ -59,11 +59,11 @@ Bu proje saf statik web teknolojileriyle yazıldığı için herhangi bir paket 
 
 1. Depoyu klonlayın:
    ```bash
-   git clone https://github.com/KULLANICI_ADINIZ/portfolio.git
+   git clone https://github.com/naildnr/naildnrrepo.git
    ```
 2. Proje dizinine gidin:
    ```bash
-   cd portfolio
+   cd naildnrrepo
    ```
 3. `index.html` dosyasını doğrudan herhangi bir web tarayıcısında açın veya VS Code **Live Server** eklentisiyle başlatın.
 
@@ -73,7 +73,7 @@ Bu proje saf statik web teknolojileriyle yazıldığı için herhangi bir paket 
 
 1. Bu projeyi kendi GitHub hesabınıza yükleyin (Push).
 2. [Vercel](https://vercel.com) paneline gidip **"Add New Project"** seçeneğini seçin.
-3. GitHub deponuzu seçip **Import** butonuna tıklayın.
+3. `naildnr/naildnrrepo` deponuzu seçip **Import** butonuna tıklayın.
 4. Framework ayarını `Other` (varsayılan) bırakıp **Deploy** butonuna basın.
 5. Siteniz saniyeler içinde ücretsiz SSL sertifikasıyla yayında olacaktır! 🎉
 
@@ -83,6 +83,7 @@ Bu proje saf statik web teknolojileriyle yazıldığı için herhangi bir paket 
 
 - **Geliştirici:** Nail Döner
 - **E-posta:** artistotales@gmail.com
+- **GitHub:** [@naildnr](https://github.com/naildnr)
 - **LinkedIn:** [Nail Döner](https://www.linkedin.com/in/nail-d%C3%B6ner-209806398/)
 - **Instagram:** [@naildnr](https://www.instagram.com/naildnr?igsh=MWdybHRxNWhkNWxkZQ==)
 
