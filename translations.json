@@ -1,0 +1,416 @@
+{
+  "nav_home": {
+    "tr": "Ana Sayfa",
+    "en": "Home",
+    "de": "Startseite",
+    "es": "Inicio"
+  },
+  "nav_about": {
+    "tr": "Hakkımda",
+    "en": "About",
+    "de": "Über mich",
+    "es": "Sobre mí"
+  },
+  "nav_projects": {
+    "tr": "Projeler",
+    "en": "Projects",
+    "de": "Projekte",
+    "es": "Proyectos"
+  },
+  "nav_contact": {
+    "tr": "İletişim",
+    "en": "Contact",
+    "de": "Kontakt",
+    "es": "Contacto"
+  },
+  "nav_cta": {
+    "tr": "Teklif Al",
+    "en": "Get Quote",
+    "de": "Angebot",
+    "es": "Cotizar"
+  },
+  "hero_badge": {
+    "tr": "Portföy & Çalışmalar",
+    "en": "Portfolio & Work",
+    "de": "Portfolio & Arbeiten",
+    "es": "Portafolio y Trabajo"
+  },
+  "hero_title1": {
+    "tr": "Merhaba, Ben",
+    "en": "Hello, I'm",
+    "de": "Hallo, ich bin",
+    "es": "Hola, soy"
+  },
+  "hero_desc": {
+    "tr": "Yaratıcı web tasarımcı ve geliştiriciyim. Markalar için estetik ve işlevselliği birleştiren dijital deneyimler üretiyorum. Modern teknolojilerle geleceği inşa ediyorum.",
+    "en": "I'm a creative web designer and developer. I produce digital experiences that combine aesthetics and functionality for brands. Building the future with modern technologies.",
+    "de": "Ich bin ein kreativer Webdesigner und -entwickler. Ich erstelle digitale Erlebnisse, die Ästhetik und Funktionalität für Marken vereinen. Baue die Zukunft mit modernen Technologien.",
+    "es": "Soy un diseñador y desarrollador web creativo. Produzco experiencias digitales que combinan estética y funcionalidad para marcas. Construyendo el futuro con tecnologías modernas."
+  },
+  "hero_btn_projects": {
+    "tr": "Projelerimi Gör",
+    "en": "View Projects",
+    "de": "Projekte ansehen",
+    "es": "Ver Proyectos"
+  },
+  "hero_btn_contact": {
+    "tr": "İletişime Geç",
+    "en": "Get in Touch",
+    "de": "Kontakt aufnehmen",
+    "es": "Contactar"
+  },
+  "hero_card1_label": {
+    "tr": "Tasarım",
+    "en": "Design",
+    "de": "Design",
+    "es": "Diseño"
+  },
+  "hero_card1_text": {
+    "tr": "89+ Proje",
+    "en": "89+ Projects",
+    "de": "89+ Projekte",
+    "es": "89+ Proyectos"
+  },
+  "hero_card2_label": {
+    "tr": "Kodlama",
+    "en": "Coding",
+    "de": "Programmierung",
+    "es": "Código"
+  },
+  "hero_card2_text": {
+    "tr": "HTML/CSS/JS",
+    "en": "HTML/CSS/JS",
+    "de": "HTML/CSS/JS",
+    "es": "HTML/CSS/JS"
+  },
+  "about_title1": {
+    "tr": "Yaratıcı",
+    "en": "Creative",
+    "de": "Kreativer",
+    "es": "Creativo"
+  },
+  "about_title2": {
+    "tr": "Süreç",
+    "en": "Process",
+    "de": "Prozess",
+    "es": "Proceso"
+  },
+  "about_desc": {
+    "tr": "Tasarımın gücüne ve kodun mantığına inanıyorum. Her proje bir hikaye anlatır, ben o hikayeyi dijital dünyaya taşıyorum.",
+    "en": "I believe in the power of design and the logic of code. Every project tells a story, and I bring that story to the digital world.",
+    "de": "Ich glaube an die Kraft des Designs und die Logik des Codes. Jedes Projekt erzählt eine Geschichte, und ich bringe diese Geschichte in die digitale Welt.",
+    "es": "Creo en el poder del diseño y la lógica del código. Cada proyecto cuenta una historia, y yo traigo esa historia al mundo digital."
+  },
+  "about_text1_start": {
+    "tr": "Merhaba! Ben",
+    "en": "Hello! I'm",
+    "de": "Hallo! Ich bin",
+    "es": "¡Hola! Soy"
+  },
+  "about_text1_mid": {
+    "tr": "Web tasarım ve geliştirme alanında tutkulu bir profesyonelim. Kullanıcı deneyimini ön planda tutarak, modern ve estetik web siteleri oluşturuyorum.",
+    "en": "I'm a passionate professional in web design and development. I create modern and aesthetic websites while prioritizing user experience.",
+    "de": "Ich bin ein leidenschaftlicher Fachmann im Webdesign und -entwicklung. Ich erstelle moderne und ästhetische Websites unter Berücksichtigung der Benutzererfahrung.",
+    "es": "Soy un profesional apasionado en diseño y desarrollo web. Creo sitios web modernos y estéticos priorizando la experiencia del usuario."
+  },
+  "about_text2_start": {
+    "tr": "Her projede",
+    "en": "In every project,",
+    "de": "In jedem Projekt",
+    "es": "En cada proyecto,"
+  },
+  "about_text2_mid": {
+    "tr": "minimalizm, fonksiyonellik ve yenilikçiliği",
+    "en": "minimalism, functionality and innovation",
+    "de": "Minimalismus, Funktionalität und Innovation",
+    "es": "minimalismo, funcionalidad e innovación"
+  },
+  "about_text2_end": {
+    "tr": "bir araya getiriyorum. Teknoloji ile sanatın kesişim noktasında kendi dilimi oluşturuyorum. Sürekli öğrenmeye ve kendimi geliştirmeye açık bir yapıya sahibim.",
+    "en": "come together. I create my own language at the intersection of technology and art. I have a structure open to continuous learning and self-improvement.",
+    "de": "vereinen sich. Ich schaffe meine eigene Sprache an der Schnittstelle von Technologie und Kunst. Ich bin stets offen für kontinuierliches Lernen und Selbstverbesserung.",
+    "es": "se unen. Creo mi propio lenguaje en la intersección de la tecnología y el arte. Tengo una estructura abierta al aprendizaje continuo y la superación personal."
+  },
+  "about_skills": {
+    "tr": "Yeteneklerim",
+    "en": "My Skills",
+    "de": "Meine Fähigkeiten",
+    "es": "Mis Habilidades"
+  },
+  "stat_projects": {
+    "tr": "Tamamlanan Proje",
+    "en": "Completed Projects",
+    "de": "Abgeschlossene Projekte",
+    "es": "Proyectos Completados"
+  },
+  "stat_experience": {
+    "tr": "Yıl Deneyim",
+    "en": "Years Experience",
+    "de": "Jahre Erfahrung",
+    "es": "Años de Experiencia"
+  },
+  "stat_satisfaction": {
+    "tr": "% Memnuniyet",
+    "en": "% Satisfaction",
+    "de": "% Zufriedenheit",
+    "es": "% Satisfacción"
+  },
+  "stat_support": {
+    "tr": "Destek",
+    "en": "Support",
+    "de": "Support",
+    "es": "Soporte"
+  },
+  "projects_title1": {
+    "tr": "Seçili",
+    "en": "Selected",
+    "de": "Ausgewählte",
+    "es": "Seleccionados"
+  },
+  "projects_title2": {
+    "tr": "Projelerim",
+    "en": "Projects",
+    "de": "Projekte",
+    "es": "Proyectos"
+  },
+  "projects_desc": {
+    "tr": "Her biri farklı bir hikaye anlatan, detaylara özen gösterilmiş çalışmalarım.",
+    "en": "Each one is a carefully crafted work telling a different story.",
+    "de": "Jedes ist eine sorgfältig gearbeitete Arbeit, die eine andere Geschichte erzählt.",
+    "es": "Cada uno es un trabajo cuidadosamente elaborado que cuenta una historia diferente."
+  },
+  "project_nd_desc": {
+    "tr": "Oyun platformu web sitesi. Glitch efektleri, neon temalı tasarım ve animasyonlu arayüz.",
+    "en": "Gaming platform website. Glitch effects, neon-themed design and animated interface.",
+    "de": "Gaming-Plattform-Website. Glitch-Effekte, Neon-Design und animierte Oberfläche.",
+    "es": "Sitio web de plataforma de juegos. Efectos glitch, diseño temático de neón e interfaz animada."
+  },
+  "project_nextpixel_desc": {
+    "tr": "Butik dijital pazarlama ajansı sitesi. Particle canvas, ambient glow ve temaya özel tasarım.",
+    "en": "Boutique digital marketing agency site. Particle canvas, ambient glow and theme-specific design.",
+    "de": "Boutique-Digitalmarketing-Agentur-Website. Particle Canvas, Ambient glow und themenspezifisches Design.",
+    "es": "Sitio de agencia de marketing digital boutique. Partículas canvas, brillo ambiental y diseño temático."
+  },
+  "project_kirmizi_desc": {
+    "tr": "Minimalist tişört koleksiyonu sitesi. Sepet sistemi, beden/renk seçimi ve toast bildirimleri.",
+    "en": "Minimalist t-shirt collection site. Cart system, size/color selection and toast notifications.",
+    "de": "Minimalistische T-Shirt-Kollektions-Website. Warenkorb-System, Größen-/Farbauswahl und Toast-Benachrichtigungen.",
+    "es": "Sitio de colección de camisetas minimalista. Sistema de carrito, selección de talla/color y notificaciones toast."
+  },
+  "project_elifsu_desc": {
+    "tr": "Freelance grafik tasarımcı portföyü. Filtreleme, hover reveal ve loading screen.",
+    "en": "Freelance graphic designer portfolio. Filtering, hover reveal and loading screen.",
+    "de": "Freelance-Grafikdesigner-Portfolio. Filterung, Hover-Reveal und Ladebildschirm.",
+    "es": "Portafolio de diseñador gráfico freelance. Filtrado, revelación hover y pantalla de carga."
+  },
+  "project_roast_desc": {
+    "tr": "Butik kahve dükkanı sitesi. Hero slider, sepet dropdown, Instagram grid ve konum bilgisi.",
+    "en": "Boutique coffee shop site. Hero slider, cart dropdown, Instagram grid and location info.",
+    "de": "Boutique-Café-Website. Hero-Slider, Warenkorb-Dropdown, Instagram-Raster und Standortinfo.",
+    "es": "Sitio de cafetería boutique. Control deslizante héroe, menú desplegable del carril, cuadrícula de Instagram e información de ubicación."
+  },
+  "project_blog_desc": {
+    "tr": "Kişisel blog sitesi. Yeşil tonlarda sade tasarım, scroll reveal ve newsletter formu.",
+    "en": "Personal blog site. Simple design in green tones, scroll reveal and newsletter form.",
+    "de": "Persönliche Blog-Website. Einfaches Design in Grüntönen, Scroll-Reveal und Newsletter-Formular.",
+    "es": "Sitio de blog personal. Diseño simple en tonos verdes, revelación de desplazamiento y formulario de boletín."
+  },
+  "tech_title1": {
+    "tr": "Kullandığım",
+    "en": "Tools",
+    "de": "Verwendete",
+    "es": "Herramientas"
+  },
+  "tech_title2": {
+    "tr": "Araçlar",
+    "en": "I Use",
+    "de": "Tools",
+    "es": "que Uso"
+  },
+  "tech_desc": {
+    "tr": "Modern web projelerimi hayata geçirirken kullandığım teknolojiler.",
+    "en": "Technologies I use to bring my modern web projects to life.",
+    "de": "Technologien, die ich verwende, um meine modernen Webprojekte zum Leben zu erwecken.",
+    "es": "Tecnologías que uso para dar vida a mis proyectos web modernos."
+  },
+  "contact_title1": {
+    "tr": "Birlikte",
+    "en": "Let's",
+    "de": "Lassen Sie uns",
+    "es": "Trabajemos"
+  },
+  "contact_title2": {
+    "tr": "Çalışalım",
+    "en": "Work Together",
+    "de": "zusammenarbeiten",
+    "es": "Juntos"
+  },
+  "contact_desc": {
+    "tr": "Yeni projeler için her zaman hazırım. Birlikte harika işler çıkaralım!",
+    "en": "I'm always ready for new projects. Let's do great things together!",
+    "de": "Ich bin immer bereit für neue Projekte. Lassen Sie uns gemeinsam großartige Dinge tun!",
+    "es": "Siempre estoy listo para nuevos proyectos. ¡Hagamos grandes cosas juntos!"
+  },
+  "contact_heading": {
+    "tr": "İletişime Geç",
+    "en": "Get in Touch",
+    "de": "Kontakt aufnehmen",
+    "es": "Contactar"
+  },
+  "contact_text": {
+    "tr": "Projeni hayal ediyor musun? Harika! Benimle iletişime geç, birlikte en iyi çözümü birlikte bulalım. Mesajını bekliyorum.",
+    "en": "Do you dream of your project? Great! Get in touch with me, let's find the best solution together. I'm waiting for your message.",
+    "de": "Träumen Sie von Ihrem Projekt? Großartig! Kontaktieren Sie mich, lassen Sie uns gemeinsam die beste Lösung finden. Ich warte auf Ihre Nachricht.",
+    "es": "¿Sueñas con tu proyecto! ¡Genial! Ponte en contacto conmigo, encontremos la mejor solución juntos. Estoy esperando tu mensaje."
+  },
+  "contact_email": {
+    "tr": "E-posta",
+    "en": "Email",
+    "de": "E-Mail",
+    "es": "Correo"
+  },
+  "contact_location": {
+    "tr": "Konum",
+    "en": "Location",
+    "de": "Standort",
+    "es": "Ubicación"
+  },
+  "contact_response": {
+    "tr": "Yanıt Süresi",
+    "en": "Response Time",
+    "de": "Antwortzeit",
+    "es": "Tiempo de Respuesta"
+  },
+  "contact_form_heading": {
+    "tr": "Mesaj Gönder",
+    "en": "Send Message",
+    "de": "Nachricht senden",
+    "es": "Enviar Mensaje"
+  },
+  "contact_form_name": {
+    "tr": "Adınız",
+    "en": "Your Name",
+    "de": "Ihr Name",
+    "es": "Tu Nombre"
+  },
+  "contact_form_name_placeholder": {
+    "tr": "Adınızı yazın...",
+    "en": "Enter your name...",
+    "de": "Geben Sie Ihren Namen ein...",
+    "es": "Ingresa tu nombre..."
+  },
+  "contact_form_email_placeholder": {
+    "tr": "ornek@gmail.com",
+    "en": "example@gmail.com",
+    "de": "beispiel@gmail.com",
+    "es": "ejemplo@gmail.com"
+  },
+  "contact_form_subject": {
+    "tr": "Konu",
+    "en": "Subject",
+    "de": "Betreff",
+    "es": "Asunto"
+  },
+  "contact_form_subject_placeholder": {
+    "tr": "Konu seçin...",
+    "en": "Select subject...",
+    "de": "Betreff auswählen...",
+    "es": "Seleccionar asunto..."
+  },
+  "contact_form_subject1": {
+    "tr": "Web Tasarım Projesi",
+    "en": "Web Design Project",
+    "de": "Webdesign-Projekt",
+    "es": "Proyecto de Diseño Web"
+  },
+  "contact_form_subject2": {
+    "tr": "Web Geliştirme Projesi",
+    "en": "Web Development Project",
+    "de": "Webentwicklungs-Projekt",
+    "es": "Proyecto de Desarrollo Web"
+  },
+  "contact_form_subject3": {
+    "tr": "UI/UX Tasarım",
+    "en": "UI/UX Design",
+    "de": "UI/UX-Design",
+    "es": "Diseño UI/UX"
+  },
+  "contact_form_subject4": {
+    "tr": "İş Birliği",
+    "en": "Collaboration",
+    "de": "Zusammenarbeit",
+    "es": "Colaboración"
+  },
+  "contact_form_subject5": {
+    "tr": "Diğer",
+    "en": "Other",
+    "de": "Sonstiges",
+    "es": "Otro"
+  },
+  "contact_form_message": {
+    "tr": "Mesajınız",
+    "en": "Your Message",
+    "de": "Ihre Nachricht",
+    "es": "Tu Mensaje"
+  },
+  "contact_form_message_placeholder": {
+    "tr": "Projeniz hakkında kısaca bilgi verin...",
+    "en": "Briefly describe your project...",
+    "de": "Beschreiben Sie Ihr Projekt kurz...",
+    "es": "Describe brevemente tu proyecto..."
+  },
+  "contact_form_submit": {
+    "tr": "Gönder ✦",
+    "en": "Send ✦",
+    "de": "Senden ✦",
+    "es": "Enviar ✦"
+  },
+  "contact_form_sending": {
+    "tr": "Gönderiliyor...",
+    "en": "Sending...",
+    "de": "Wird gesendet...",
+    "es": "Enviando..."
+  },
+  "footer_rights": {
+    "tr": "Tüm hakları saklıdır.",
+    "en": "All rights reserved.",
+    "de": "Alle Rechte vorbehalten.",
+    "es": "Todos los derechos reservados."
+  },
+  "loader_text": {
+    "tr": "PORTFÖY YÜKLENİYOR",
+    "en": "LOADING PORTFOLIO",
+    "de": "PORTFOLIO WIRD GELADEN",
+    "es": "CARGANDO PORTAFOLIO"
+  },
+  "toast_form_success": {
+    "tr": "Mesajınız gönderildi! En kısa sürede dönüş yapacağız. ✅",
+    "en": "Your message has been sent! We'll get back to you soon. ✅",
+    "de": "Ihre Nachricht wurde gesendet! Wir melden uns bald bei Ihnen. ✅",
+    "es": "¡Tu mensaje ha sido enviado! Te responderemos pronto. ✅"
+  },
+  "toast_form_error_name": {
+    "tr": "Lütfen tüm zorunlu alanları doldurun.",
+    "en": "Please fill in all required fields.",
+    "de": "Bitte füllen Sie alle Pflichtfelder aus.",
+    "es": "Por favor, completa todos los campos obligatorios."
+  },
+  "toast_form_error_email": {
+    "tr": "Geçerli bir e-posta adresi girin.",
+    "en": "Please enter a valid email address.",
+    "de": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+    "es": "Por favor, ingresa una dirección de correo válida."
+  },
+  "toast_project_prefix": {
+    "tr": "detayları yakında... 🚀",
+    "en": "details coming soon... 🚀",
+    "de": "Details bald verfügbar... 🚀",
+    "es": "detalles próximamente... 🚀"
+  },
+  "contact_form_saving": {
+    "tr": "Gönderiliyor...",
+    "en": "Sending...",
+    "de": "Wird gesendet...",
+    "es": "Enviando..."
+  }
+}
